@@ -620,8 +620,11 @@ h1, h2, h3, h4, h5, h6 {
 
 .cnl-logo {
     display: block;
-    width: min(1440px, 100%);
-    height: auto;
+    width: 100%;
+    aspect-ratio: 21 / 9;   /* wide, short banner */
+    max-height: 280px;
+    object-fit: cover;
+    object-position: center;
     margin: 0 0 2rem;
 }
 
